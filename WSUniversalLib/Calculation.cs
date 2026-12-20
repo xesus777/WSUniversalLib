@@ -4,7 +4,7 @@ namespace WSUniversalLib
 {
     public class Calculation
     {
-        public static int GetQuantityForOrder(int categoryId, int supplierId, int count, float price, float discount)
+        public static int GetQuantityForOrder(int categoryId, int supplierId, int count, float price, float discount) 
         {
             if (count <= 0 || price <= 0f || discount < 0f || discount >= 100f)
             {
